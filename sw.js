@@ -1,4 +1,4 @@
-const CACHE='son-sefer-v3';
+const CACHE='son-sefer-v4';
 const FILES=['./','index.html','manifest.webmanifest','icon-192.png','icon-512.png','lib/three.module.min.js','js/ui.js?v=2','js/sahne.js?v=2','js/sefer.js?v=2','js/ses.js?v=2'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES)).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith('son-sefer-')&&x!==CACHE).map(x=>caches.delete(x)))).then(()=>self.clients.claim()))});
