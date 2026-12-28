@@ -1,4 +1,4 @@
-import * as Z from './sefer.js?v=3'; import * as R from './sahne.js?v=3'; import { cal, ses, uyan, vurus } from './ses.js?v=3';
+import * as Z from './sefer.js?v=4'; import * as R from './sahne.js?v=4'; import { cal, ses, uyan, vurus } from './ses.js?v=4';
 const $ = q => document.querySelector(q), $$ = q => [...document.querySelectorAll(q)];
 const S = Object.assign({ n: 1, h: [], yol: 0, bus: 0, ses: 1, muz: 1, sim: 0 }, (() => { try { return JSON.parse(localStorage.sonsefer1 || '{}'); } catch { return {}; } })()), kay = () => { try { localStorage.sonsefer1 = JSON.stringify(S); } catch { } };
 let B, D, gec = [], bit = false, tik = 0, elle = false;
