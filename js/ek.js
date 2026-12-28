@@ -1,0 +1,15 @@
+// Son Sefer: görevler, yetenekler, modlar, albüm. Hiçbir modda süre yok, yalnız yardımsız çözmek sayılır.
+const gun = Math.floor(Date.now() / 864e5), ya = v => v ? v + ' yardımla' : 'yardımsız', sec = (L, i) => L[(gun + i) % L.length];
+const MOD = [
+  { id: 'gunun', ad: 'Günün Seferi', ne: 'Garaj her gün değişir. Geri alma ve ipucu yardım sayılır.', dur: 5, no: 100 + gun % 300 },
+  { id: 'dort', ad: 'Dört Durak', ne: 'Bir durak eksik, sırayı iyi düşün.', dur: 4, no: sec([24, 27, 31, 33, 36, 39, 42, 46, 48, 52], 0) },
+  { id: 'uc', ad: 'Üç Durak', ne: 'Küçük garaj, yalnız üç durak.', dur: 3, no: sec([12, 13, 16, 17, 19, 21, 23, 26, 28, 31], 3) },
+  { id: 'dolu', ad: 'Dolu Garaj', ne: 'Yirmi sekiz otobüs, dört durak.', dur: 4, no: sec([54, 56, 58], 1) }].map(m => ({ ...m, az: 1, es: [8, 3, 0], y: ya }));
+export const modKur = null;
+export function tanit(I, c) { I.kur({ ad: 'son-sefer', kayit: ['sonsefer1'], font: 'Quicksand,system-ui,sans-serif', menu: '#pen', renk: { z: '#23273a', k: '#2f344b', dk: '#434966', y: '#e6e4ee', s: '#b3b6ca', v: '#ffb648', vy: '#1b1e2d', yr: '#ffb648' }, eski: () => c.S.n > 1, dur: c.dur, ses: () => c.cal.tik(), yenile: c.evCiz, eve: c.ev,
+  para: { ad: 'bilet', ver: n => { c.S.bil += n; c.kaydet(); }, dk: () => 3 },
+  sayac: { yolcu: '{n} yolcuyu evine götür', bus: '{n} otobüsü yola çıkar', sefer: '{n} sefer tamamla', semt: '{n} semti aydınlat', oyun: '{n} garaj boşalt', gun: '{n} ayrı gün gel', mod: '{n} mod bitir', mod3: '{n} modu yardımsız çöz' }, ist: { yolcu: 'Evine varan yolcu', bus: 'Yola çıkan otobüs', sefer: 'Tamamlanan sefer', semt: 'Aydınlanan semt', mod: 'Bitirilen mod' },
+  gunluk: [['yolcu', 100], ['bus', 25], ['sefer', 2], ['yolcu', 180], ['oyun', 3]], haftalik: [['yolcu', 900], ['bus', 180], ['sefer', 14], ['mod', 4], ['gun', 4]],
+  basarim: [['yolcu', [200, 3000, 15000], 'Herkes Evinde'], ['bus', [50, 700, 3500], 'Uzun Yol'], ['sefer', [5, 40, 150], 'Gece Vardiyası'], ['semt', [1, 5, 15], 'Işıklar Yandı'], ['mod', [2, 12, 40], 'Meraklı'], ['mod3', [1, 6, 20], 'Kendi Başına'], ['gun', [3, 14, 40], 'Sakin Geceler']],
+  yetenek: [['ek', 'Geniş Terminal', 'Her basamak seferde bir bedava durak hakkı ekler.', 3], ['kaz', 'Bilet Koçanı', 'Her basamak kazandığın bileti %6 artırır.', 5]],
+  mod: MOD.map(m => ({ ...m, ac: c.gir })), album: { ad: 'Gece Defteri', ton: 35, sayfa: [['Gökyüzü', [['Kutup Yıldızı', 'Kuzey gökyüzünde neredeyse hiç yerinden oynamaz.'], ['Venüs', 'Aydan sonra gecenin en parlak cismidir.'], ['Samanyolu', "Güneş'in de içinde olduğu gökada."]]], ['Akşam bahçesi', [['Akşamsefası', 'Çiçekleri öğleden sonra açılır.'], ['Melisa', 'Limon kokulu yaprakları çay gibi demlenir.'], ['Hanımeli', 'Kokusu akşam güçlenir, gece kelebeklerini çağırır.']]], ['Gece uyanıkları', [['Kirpi', 'Kışı uykuda geçirir.'], ['Ateş böceği', 'Işığı neredeyse hiç ısı yaymaz.'], ['Cırcır böceği', 'Sesi kanatlarını birbirine sürterek çıkarır.']]], ['Yolda', [['Tramvay', "İstanbul'da atlı tramvay 1871'de çalışmaya başladı."], ['Sokak lambası', 'İlk örnekleri yağ yakardı.'], ['Vapur', "Boğaz'ın iki yakasını yüz elli yılı aşkın süredir bağlar."]]]] } }); }
