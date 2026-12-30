@@ -1,5 +1,5 @@
-const CACHE='son-sefer-v8';
-const FILES=['./','index.html','manifest.webmanifest','icon-192.png','icon-512.png','js/ek.js?v=6','js/ilerleme.js?v=6','lib/three.module.min.js','js/gorsel.js?v=6','js/ui.js?v=6','js/sahne.js?v=6','js/sefer.js?v=6','js/ses.js?v=6'];
+const CACHE='son-sefer-v9';
+const FILES=['./','index.html','manifest.webmanifest','icon-192.png','icon-512.png','js/ek.js?v=7','js/ilerleme.js?v=7','lib/three.module.min.js','js/gorsel.js?v=7','js/ui.js?v=7','js/sahne.js?v=7','js/sefer.js?v=7','js/ses.js?v=7'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES)).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith('son-sefer-')&&x!==CACHE).map(x=>caches.delete(x)))).then(()=>self.clients.claim()))});
 const koy=(q,r)=>{if(r.ok||r.type==='opaque'){const c=r.clone();caches.open(CACHE).then(x=>x.put(q,c))}return r};

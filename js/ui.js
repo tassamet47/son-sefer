@@ -1,5 +1,5 @@
-import * as Z from './sefer.js?v=6'; import * as R from './sahne.js?v=6'; import { cal, ses, uyan, vurus } from './ses.js?v=6';
-import * as I from './ilerleme.js?v=6'; import { tanit, modKur } from './ek.js?v=6';
+import * as Z from './sefer.js?v=7'; import * as R from './sahne.js?v=7'; import { cal, ses, uyan, vurus } from './ses.js?v=7';
+import * as I from './ilerleme.js?v=7'; import { tanit, modKur } from './ek.js?v=7';
 const $ = q => document.querySelector(q), $$ = q => [...document.querySelectorAll(q)];
 const S = Object.assign({ n: 1, h: [], yol: 0, bus: 0, bil: 0, ses: 1, muz: 1, sim: 0 }, (() => { try { return JSON.parse(localStorage.sonsefer1 || '{}'); } catch { return {}; } })()), kay = () => { try { localStorage.sonsefer1 = JSON.stringify(MD ? { ...S, n: MD.n, h: MD.h } : S); } catch { } };
 var MD = null; const UCRET = 15, hak = () => Z.EKMAX + I.yet('ek'), basD = () => { const D = Z.ilk(B); if (MD) D.dr.length = MD.m.dur; return D; }, fazla = () => D.dr.length - (MD ? MD.m.dur : Z.DURAK);
