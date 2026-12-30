@@ -1,5 +1,5 @@
-import * as Z from './sefer.js?v=8'; import * as R from './sahne.js?v=8'; import { cal, ses, uyan, vurus } from './ses.js?v=8';
-import * as I from './ilerleme.js?v=8'; import { tanit } from './ek.js?v=8';
+import * as Z from './sefer.js?v=9'; import * as R from './sahne.js?v=9'; import { cal, ses, uyan, vurus } from './ses.js?v=9';
+import * as I from './ilerleme.js?v=9'; import { tanit } from './ek.js?v=9';
 const $ = q => document.querySelector(q), $$ = q => [...document.querySelectorAll(q)], ek = n => n.toLocaleString('tr-TR');
 const S = Object.assign({ n: 1, p: [], yol: 0, bus: 0, bil: 0, ses: 1, muz: 1, sim: 0, boya: 0, oto: [0], kd: 0 }, (() => { try { return JSON.parse(localStorage.sonsefer1 || '{}'); } catch { return {}; } })()); S.h = []; // h: eski otobüs park bulmacasının hamleleri, artık kullanılmaz
 const kay = () => { try { localStorage.sonsefer1 = JSON.stringify(MD ? { ...S, n: MD.n, p: MD.p, yar: MD.yar } : S); } catch { } };

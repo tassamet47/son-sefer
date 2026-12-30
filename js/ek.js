@@ -7,7 +7,7 @@ const MOD = [
   { id: 'uc', ad: 'Uzun Gece', ne: 'Yedi yolcu, uzun bir güzergâh.', no: sec(90, 3), ek: { K: 4, y: 7, W: 6, H: 8, kolay: .02 } },
   { id: 'dolu', ad: 'Kapalı Sokaklar', ne: 'Sokakların çoğu kapalı, iyi düşün.', no: sec(90, 1), ek: { K: 3, y: 6, kap: .34, kolay: .03 } }].map(m => ({ ...m, az: 1, es: [4, 1, 0], y: ya }));
 export function tanit(I, c) { I.kur({ ad: 'son-sefer', kayit: ['sonsefer1'], font: 'Quicksand,system-ui,sans-serif', menu: '#pen', sessiz: 1, css: CSS, renk: { z: '#161927', k: '#262b40', dk: '#3b415c', y: '#e6e4ee', s: '#b3b6ca', v: '#ffb648', vy: '#1b1e2d', yr: '#ffb648' }, eski: () => c.S.n > 1, dur: c.dur, ses: () => c.cal.tik(), yenile: c.evCiz, eve: c.ev,
-  para: { ad: 'bilet', ver: n => { c.S.bil += n; c.kaydet(); }, dk: () => 3 },
+  para: { ad: 'bilet', var: () => c.S.bil, ver: n => { c.S.bil += n; c.kaydet(); }, dk: () => 3 },
   sayac: { yolcu: '{n} yolcuyu evine götür', bus: '{n} durağa uğra', sefer: '{n} sefer tamamla', semt: '{n} semti aydınlat', oyun: '{n} mahalle bitir', gun: '{n} ayrı gün gel', mod: '{n} mod bitir', mod3: '{n} modu ipucusuz çöz' }, ist: { yolcu: 'Evine varan yolcu', bus: 'Uğranan durak', sefer: 'Tamamlanan sefer', semt: 'Aydınlanan semt', mod: 'Bitirilen mod' },
   gunluk: [['yolcu', 8], ['bus', 24], ['sefer', 2], ['yolcu', 15], ['oyun', 3]], haftalik: [['yolcu', 70], ['bus', 150], ['sefer', 14], ['mod', 4], ['gun', 4]],
   basarim: [['yolcu', [20, 300, 1500], 'Herkes Evinde'], ['bus', [50, 700, 3500], 'Uzun Yol'], ['sefer', [5, 40, 150], 'Gece Vardiyası'], ['semt', [1, 5, 15], 'Işıklar Yandı'], ['mod', [2, 12, 40], 'Meraklı'], ['mod3', [1, 6, 20], 'Kendi Başına'], ['gun', [3, 14, 40], 'Sakin Geceler']],

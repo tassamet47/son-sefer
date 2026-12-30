@@ -1,5 +1,5 @@
-import * as T from 'three'; import { Hat, PBR, fxEkle, malzemeler } from './gorsel.js?v=8';
-import { rng, oku, kn } from './sefer.js?v=8';
+import * as T from 'three'; import { Hat, PBR, fxEkle, malzemeler } from './gorsel.js?v=9';
+import { rng, oku, kn } from './sefer.js?v=9';
 const C = new T.Color(), lerp = (a, b, k) => a + (b - a) * k, clamp = (x, a, b) => Math.max(a, Math.min(b, x)), M4 = new T.Matrix4(), QU = new T.Quaternion(), EU = new T.Euler(), P3 = new T.Vector3(), S3 = new T.Vector3();
 export const RENK = ['#d9705f', '#5f9fd1', '#dba648', '#a488cf', '#74ad78', '#e6dcc8', '#d0609c'];
 // semtler: gökyüzü, yer, yol, ev duvarı, çatı, lamba, hava
